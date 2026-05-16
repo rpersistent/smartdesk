@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SmartDesk.Api/SmartDesk.Api.csproj" />
+    <Project Path="src/SmartDesk.Application/SmartDesk.Application.csproj" />
+    <Project Path="src/SmartDesk.Contracts/SmartDesk.Contracts.csproj" />
+    <Project Path="src/SmartDesk.Domain/SmartDesk.Domain.csproj" />
+    <Project Path="src/SmartDesk.Infrastructure/SmartDesk.Infrastructure.csproj" />
+  </Folder>
+</Solution>

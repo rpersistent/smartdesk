@@ -1,0 +1,40 @@
+{
+  "folders": [
+    {
+      "name": "SmartDesk Root",
+      "path": "."
+    },
+    {
+      "name": "SmartDesk.Web",
+      "path": "smartdesk-web"
+    },
+    {
+      "name": "SmartDesk.Api",
+      "path": "smartdesk-api"
+    },
+    {
+      "name": "SmartDesk.AI",
+      "path": "smartdesk-ai"
+    },
+    {
+      "name": "SmartDesk.Database",
+      "path": "smartdesk-database"
+    },
+    {
+      "name": "SmartDesk.Infra",
+      "path": "smartdesk-infra"
+    },
+    {
+      "name": "SmartDesk.Docs",
+      "path": "smartdesk-docs"
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/bin": true,
+      "**/obj": true,
+      "**/__pycache__": true,
+      "**/node_modules": true
+    }
+  }
+}

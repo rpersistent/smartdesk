@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <Compile Include="../SmartDesk.Domain/*.cs" Link="Domain/%(Filename)%(Extension)" />
+    <Compile Include="../SmartDesk.Contracts/*.cs" Link="Contracts/%(Filename)%(Extension)" />
+  </ItemGroup>
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+</Project>
